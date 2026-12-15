@@ -71,7 +71,7 @@ export const ROOMS = [
         img: '1613794713137-a78aba4be84a',
         art: '/images/about/rooms/kingfisher.png',
         blurb:
-            'Precise, colourful and always darting toward new discoveries — like the kingfisher in flight. Children engage in our 3-year-old kindergarten program, Victorian Government funded, led by a VIT-registered Early Childhood Teacher.',
+            'Precise, colourful and always darting toward new discoveries — like the kingfisher in flight. Children engage in our 3-year-old kindergarten program, Victorian Government, led by a VIT-registered Early Childhood Teacher.',
     },
     {
         id: 'kangaroo',
@@ -85,7 +85,7 @@ export const ROOMS = [
         img: '1607453998825-f3f36da5ab18',
         art: '/images/about/rooms/kangaroo.png',
         blurb:
-            'Strong, fast and ready to leap into the world. The Kangaroo Room delivers our funded 4-year-old kindergarten program — 15 hours per week — developing literacy, numeracy and the social-emotional skills needed for a confident school transition.',
+            'Strong, fast and ready to leap into the world. The Kangaroo Room delivers our 4-year-old kindergarten program — 15 hours per week — developing literacy, numeracy and the social-emotional skills needed for a confident school transition.',
     },
     {
         id: 'emu',

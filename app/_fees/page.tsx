@@ -49,7 +49,7 @@ export default function FeesPage() {
                 title="Making Quality Care Affordable"
                 lead={FEES_INTRO.lead}
                 image={PAGE_MEDIA.fees.hero.src}
-                badges={['3-Day CCS Guarantee', 'Kinder Funding · up to $2,500/yr', 'Not-for-Profit']}
+                badges={['3-Day CCS Guarantee', 'Kinder · up to $2,500/yr', 'Not-for-Profit']}
                 variant="editorial"
                 parallax
             />
@@ -125,7 +125,7 @@ export default function FeesPage() {
                                 {money(estimate.low)}–{money(estimate.high)}
                             </span>
                             <span className="estimator-result-sub">
-                                before Victorian Kinder Funding for eligible 3 &amp; 4 year olds
+                                before Victorian Kinder for eligible 3 &amp; 4 year olds
                             </span>
                             <span className="estimator-result-saving">
                                 Full fee would be <b>{money(estimate.full)}/wk</b> — the subsidy saves you

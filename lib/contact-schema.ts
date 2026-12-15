@@ -14,8 +14,8 @@ import { z } from 'zod';
 
 export const PROGRAM_OPTIONS = [
     'Long Day Care',
-    'Funded 3-Year-Old Kinder',
-    'Funded 4-Year-Old Kinder',
+    '3-Year-Old Kinder',
+    '4-Year-Old Kinder',
     'Before & After Kinder Care',
     'School Holiday Program',
     'Not sure yet — please advise',

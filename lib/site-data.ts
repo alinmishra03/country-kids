@@ -46,7 +46,7 @@ export const SOCIALS = [
 /* Trust badges shown in the hero, compliance strip and footer. */
 export const TRUST_BADGES = [
     'NQF Approved Provider',
-    'Victorian Kinder Funding',
+    'Victorian Kinder',
     'Child Safe Organisation',
     'Not-for-Profit Organisation',
     'National Worker Register Compliant',

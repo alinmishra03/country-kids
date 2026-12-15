@@ -38,7 +38,7 @@ const ACCREDITATIONS = [
     { icon: 'landmark', label: 'NQF Approved Provider' },
     { icon: 'shield', label: 'Child Safe Organisation' },
     { icon: 'clipboard-check', label: 'Registered on Starting Blocks' },
-    { icon: 'graduation', label: 'Victorian Funded Kinder' },
+    { icon: 'graduation', label: 'Victorian Kinder' },
     { icon: 'users', label: 'National Worker Register' },
     { icon: 'heart-handshake', label: 'Working with Children Checked' },
 ];

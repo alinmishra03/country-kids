@@ -11,7 +11,7 @@ export const FAQS = [
     },
     {
         q: 'Is kindergarten really free at Country Kids?',
-        a: 'Yes. Victorian Government Kinder Funding is available for eligible 3 and 4 year olds enrolled in our Kingfisher Room (3yr Kinder) and Kangaroo Room (4yr Kinder). The 4-year-old program offers 15 funded hours per week, saving families up to $2,500 per year. Please ask us about your eligibility when you book a tour.',
+        a: 'Yes. Victorian Government Kinder is available for eligible 3 and 4 year olds enrolled in our Kingfisher Room (3yr Kinder) and Kangaroo Room (4yr Kinder). The 4-year-old program offers 15 hours per week, saving families up to $2,500 per year. Please ask us about your eligibility when you book a tour.',
     },
     {
         q: 'How does the 2026 CCS 3-Day Guarantee affect us?',

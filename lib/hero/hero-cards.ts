@@ -96,7 +96,7 @@ const CENTRE_CARDS: HeroCard[] = [
         title: 'Free Kinder',
         subtitle: '3 & 4-year-old programs',
         description:
-            'Victorian Government funded kindergarten, delivered on site by VIT-registered Early Childhood Teachers.',
+            'Victorian Government kindergarten, delivered on site by VIT-registered Early Childhood Teachers.',
         href: '/fees',
         cta: 'See fees & subsidies',
     },

@@ -76,9 +76,9 @@ export const CURRICULUM_SERIES = [
         accent: 'teal',
         tagline: 'Ready to leap into the world',
         blurb:
-            'Funded kindergarten and school-readiness — literacy, numeracy and the confidence to step out strong.',
+            'Kindergarten and school-readiness — literacy, numeracy and the confidence to step out strong.',
         cards: [
-            { title: 'School Readiness', outcome: 'VEYLDF O5 · NQS QA1', text: 'Funded 3 & 4 year old kindergarten building literacy, numeracy and independence.' },
+            { title: 'School Readiness', outcome: 'VEYLDF O5 · NQS QA1', text: '3 & 4 year old kindergarten building literacy, numeracy and independence.' },
             { title: 'Confident Communicators', outcome: 'VEYLDF O5 · NQS QA1', text: 'Language-rich programs led by VIT-registered Early Childhood Teachers.' },
             { title: 'Ready to Leap', outcome: 'VEYLDF O1 · NQS QA6', text: 'Social-emotional skills for a strong, confident transition to school.' },
         ],

@@ -319,7 +319,7 @@ export default function EnrolEnquiryForm() {
                     </li>
                     <li>
                         <Icon name="graduation" aria-hidden="true" />
-                        Funded 3 &amp; 4 year old kinder
+                        3 &amp; 4 year old kinder
                     </li>
                     <li>
                         <Icon name="shield" aria-hidden="true" />
@@ -586,7 +586,7 @@ export default function EnrolEnquiryForm() {
                         id="message"
                         label="Your message"
                         error={errors.message?.message}
-                        hint="Allergies, siblings enrolling together, funding questions — anything at all."
+                        hint="Allergies, siblings enrolling together, questions — anything at all."
                         optional
                     >
                         <textarea

@@ -25,7 +25,7 @@ import { HeroNavProvider } from '@/components/providers/HeroNavProvider';
 const SITE_URL = 'https://www.countrykids.au';
 const SITE_TITLE = 'Country Kids Learning Center — Rooted in Country, Flourishing Together';
 const SITE_DESC =
-    'A not-for-profit early learning center in Ravenhall, Victoria. Seven purpose-named rooms for children 6 weeks to 6 years, funded 3 & 4 year old kinder, five fresh meals daily. Book a free tour today.';
+    'A not-for-profit early learning center in Ravenhall, Victoria. Seven purpose-named rooms for children 6 weeks to 6 years, 3 & 4 year old kinder, five fresh meals daily. Book a free tour today.';
 
 export const metadata = {
     /* Without this, Next emits the relative "/og-image.png" as-is. Every

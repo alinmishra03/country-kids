@@ -34,9 +34,9 @@ export const COMPLIANCE_PILLARS = [
     },
     {
         icon: 'graduation',
-        title: 'Victorian Kinder Funding',
+        title: 'Victorian Kinder',
         text:
-            'Registered with the Victorian Government to deliver funded 3 and 4 Year Old Kindergarten, saving eligible families up to $2,500 per year.',
+            'Registered with the Victorian Government to deliver 3 and 4 Year Old Kindergarten, saving eligible families up to $2,500 per year.',
         image: crop('1578349035260-9f3d4042f1f7', 600, 800),
     },
 ];

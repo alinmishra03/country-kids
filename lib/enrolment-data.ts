@@ -43,9 +43,9 @@ export const ENROL_STEPS = [
 
 export const KINDER_CALLOUT = {
     icon: 'graduation',
-    title: 'Victorian Kinder Funding Available',
+    title: 'Victorian Kinder Available',
     text:
-        'Eligible 3 and 4 year olds can access FREE government-funded kindergarten through our Kingfisher and Kangaroo rooms. Ask us about funding when you book your tour.',
+        'Eligible 3 and 4 year olds can access FREE government kindergarten through our Kingfisher and Kangaroo rooms. Ask us when you book your tour.',
 };
 
 export const FORM_INTRO = {

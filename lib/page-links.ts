@@ -123,7 +123,7 @@ export const PAGE_LINKS: PageLink[] = [
         href: '/fees',
         title: 'Fees & CCS',
         summary:
-            'Child Care Subsidy and Victorian Kinder Funding explained, including the three subsidised days per fortnight guaranteed from 2026.',
+            'Child Care Subsidy and Victorian Kinder explained, including the three subsidised days per fortnight guaranteed from 2026.',
         icon: 'calculator',
         ariaLabel: 'View fees and subsidy information',
         image: art('1596464716127-f2a82984de30'),

@@ -1,10 +1,10 @@
 import { crop } from '@/lib/images';
 
 export const FEES_INTRO = {
-    kicker: 'Fees & Funding',
+    kicker: 'Fees',
     title: 'Making Quality Care Affordable',
     lead:
-        'The Australian Government’s Child Care Subsidy and Victoria’s Kinder Funding can dramatically reduce your out-of-pocket costs. From January 2026, all eligible families are guaranteed 3 subsidised days per fortnight — no activity test required.',
+        'The Australian Government’s Child Care Subsidy and Victoria’s Kinder can dramatically reduce your out-of-pocket costs. From January 2026, all eligible families are guaranteed 3 subsidised days per fortnight — no activity test required.',
 };
 
 export const SUBSIDY_STEPS = [
@@ -31,9 +31,9 @@ export const SUBSIDY_STEPS = [
     },
     {
         icon: 'graduation',
-        title: 'Stack Victorian Kinder Funding',
+        title: 'Stack Victorian Kinder',
         text:
-            'Eligible 3 and 4 year olds receive additional Victorian Government Kinder Funding on top of CCS, saving families up to $2,500 per year.',
+            'Eligible 3 and 4 year olds receive additional Victorian Government Kinder on top of CCS, saving families up to $2,500 per year.',
         image: crop('1501686637-b7aa9c48a882', 600, 800),
     },
 ];
